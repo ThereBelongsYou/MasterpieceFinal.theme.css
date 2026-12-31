@@ -1,0 +1,71 @@
+/**
+ * @name Masterpiece Final
+ * @description Masterpiece Discord Theme Final
+ * @author Mr. Waryene
+ * @version 4.0.0
+ */
+
+:root,
+.theme-dark,
+.theme-light {
+  --background-primary: transparent !important;
+  --background-secondary: transparent !important;
+  --background-secondary-alt: transparent !important;
+  --background-tertiary: transparent !important;
+  --background-base-low: transparent !important;
+  --background-base-lower: transparent !important;
+  --background-base-lowest: transparent !important;
+  --chat-background: transparent !important;
+  --channeltextarea-background: rgba(0, 0, 0, 0.45) !important;
+}
+
+*,
+*::before,
+*::after {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+body {
+  background-image: url("https://media.discordapp.net/attachments/1372880547688218645/1587045348675944489/AQOMZVpKy4wrIwvLukPoDRXSB8m6qCpJZunS-ZPiJ0FiEUpSx_hj-i64sfnXk19LsKgA1deJ1vltgHJCxm1WgYibXQMBELabbfbKtcpn-man-vkBSWcH76Wblk_V.png?ex=6b3382a9&is=6b323129&hm=991f5bb5ac40a6875761b86108a1270a2a109e60b96ca5dad90e0e43a74b03fb") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+}
+
+#app-mount {
+  position: relative !important;
+  z-index: 1 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+#app-mount > div,
+[class*="appMount"],
+[class*="bg_"],
+[class*="app_"],
+[class*="base_"],
+[class*="content_"],
+[class*="sidebar"],
+[class*="chat"],
+[class*="container"],
+[class*="members"],
+[class*="panels"],
+[class*="nowPlaying"],
+[class*="peopleColumn"],
+[class*="standardSidebarView"],
+[class*="sidebarRegion"],
+[class*="contentRegion"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
