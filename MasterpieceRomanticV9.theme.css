@@ -1,0 +1,18 @@
+/**
+ * @name Masterpiece Romantic
+ * @author Mr. Waryene
+ * @version 9.0.0
+ * @description Masterpiece Romantic Discord Theme
+ */
+@import url("https://capnkitten.github.io/BetterDiscord/Themes/Translucence/css/source.css");
+:root {
+  --app-bg: url("https://raw.githubusercontent.com/ThereBelongsYou/MasterpieceFinal.theme.css/main/background.png") center / cover no-repeat !important;
+  --app-blur: 0px !important;
+  --app-margin: 0px !important;
+  --app-radius: 0px !important;
+  --app-accent-rgb: 255,105,180 !important;
+  --app-accent-opacity: 1 !important;
+  --sidebar-color: rgba(40,0,25,0.50) !important;
+  --main-content-color: rgba(40,0,25,0.38) !important;
+  --messages-color: rgba(40,0,25,0.32) !important;
+}
