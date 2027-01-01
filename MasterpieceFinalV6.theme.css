@@ -1,0 +1,24 @@
+/**
+ * @name Masterpiece Final
+ * @author Mr. Waryene
+ * @version 5.0.0
+ * @description Masterpiece Final Discord Theme
+ */
+:root, .theme-dark, .theme-light, .visual-refresh {
+  --bg-base-primary: transparent !important;
+  --bg-base-secondary: rgba(0,0,0,0.55) !important;
+  --bg-base-tertiary: rgba(0,0,0,0.65) !important;
+  --bg-surface-overlay: rgba(0,0,0,0.75) !important;
+  --bg-surface-raised: rgba(0,0,0,0.60) !important;
+  --app-frame-background: transparent !important;
+  --background-primary: transparent !important;
+  --background-secondary: rgba(0,0,0,0.55) !important;
+  --background-tertiary: rgba(0,0,0,0.65) !important;
+  --channeltextarea-background: rgba(0,0,0,0.65) !important;
+}
+body, #app-mount, [class*="appMount"] {
+  background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url("https://raw.githubusercontent.com/ThereBelongsYou/MasterpieceFinal.theme.css/main/background.png") center / cover no-repeat fixed !important;
+}
+#app-mount div {
+  background-color: transparent;
+}
